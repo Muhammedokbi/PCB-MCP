@@ -1,0 +1,12 @@
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\tracing/a29f3957eff80037\out\tracing-a29f3957eff80037.d: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\macros.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\dispatcher.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\field.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\instrument.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\level_filters.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\span.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\subscriber.rs
+
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\tracing/a29f3957eff80037\out\libtracing-a29f3957eff80037.rmeta: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\macros.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\dispatcher.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\field.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\instrument.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\level_filters.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\span.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\subscriber.rs
+
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\lib.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\macros.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\dispatcher.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\field.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\instrument.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\level_filters.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\span.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-0.1.45\src\subscriber.rs:

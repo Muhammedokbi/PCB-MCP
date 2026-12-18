@@ -1,0 +1,18 @@
+# İlk iki katmanlı prototip, ölçüler mm
+grid = 0.25
+edge = 0.5
+signal = 0.25
+power = 0.5
+clearance = 0.25
+via = 0.65
+drill = 0.30
+ring = 0.14
+candidates = 8
+iterations = 10
+[weights]
+length = 10.0
+via = 5.0
+bend = 1.0
+direction = 8.0
+block = 15.0
+ground = 20.0

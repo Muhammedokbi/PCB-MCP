@@ -1,0 +1,14 @@
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\ref-cast/c1834f4b5d8ab712\out\ref_cast-c1834f4b5d8ab712.d: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\custom.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\layout.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\trivial.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\private.rs C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\ref-cast/ef0454d52b2220b5\out/private.rs
+
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\ref-cast/c1834f4b5d8ab712\out\libref_cast-c1834f4b5d8ab712.rlib: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\custom.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\layout.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\trivial.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\private.rs C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\ref-cast/ef0454d52b2220b5\out/private.rs
+
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\ref-cast/c1834f4b5d8ab712\out\libref_cast-c1834f4b5d8ab712.rmeta: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\custom.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\layout.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\trivial.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\private.rs C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\ref-cast/ef0454d52b2220b5\out/private.rs
+
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\lib.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\custom.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\layout.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\trivial.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ref-cast-1.0.27\src\private.rs:
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\ref-cast/ef0454d52b2220b5\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\LİA\\Documents\\PCB-MCP\\servo8\\target\\release\\build\\ref-cast/ef0454d52b2220b5\\out

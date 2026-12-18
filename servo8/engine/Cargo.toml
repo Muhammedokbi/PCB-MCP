@@ -1,0 +1,14 @@
+[package]
+name="pcb-engine"
+version="0.1.0"
+edition="2024"
+
+[dependencies]
+serde.workspace=true
+serde_json.workspace=true
+anyhow.workspace=true
+toml="1"
+rand="0.9"
+rand_chacha="0.9"
+sha2="0.11"
+

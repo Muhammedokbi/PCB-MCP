@@ -1,0 +1,6 @@
+/target/
+/output/
+/local/
+*.tmp
+
+/.codex/config.toml

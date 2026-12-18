@@ -1,0 +1,15 @@
+{
+ "board":{"layers":2},
+ "components":[
+  {"ref":"BT1","part":"CR2032_HOLDER","value":"CR2032","block":"power"},
+  {"ref":"SW1","part":"TACT_6x6","value":"BUTTON","block":"input"},
+  {"ref":"R1","part":"R_0805","value":"560R","block":"output"},
+  {"ref":"D1","part":"LED_0805","value":"RED","block":"output"}
+ ],
+ "nets":[
+  {"name":"VBAT","class":"power","pins":["BT1.+","SW1.1","SW1.2"]},
+  {"name":"SW_OUT","class":"signal","pins":["SW1.3","SW1.4","R1.1"]},
+  {"name":"LED_A","class":"signal","pins":["R1.2","D1.A"]},
+  {"name":"GND","class":"ground","pins":["D1.K","BT1.-"]}
+ ]
+}

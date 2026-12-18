@@ -1,0 +1,398 @@
+{
+  "board": {
+    "height_mm": 48.0,
+    "layers": 2,
+    "width_mm": 84.0
+  },
+  "components": [
+    {
+      "block": "controller",
+      "part": "DOIT_V1_30",
+      "ref": "U1",
+      "value": "ESP32-DevKit-V1"
+    },
+    {
+      "block": "power",
+      "part": "WIRE_5V",
+      "ref": "IN1",
+      "value": "5V-IN"
+    },
+    {
+      "block": "power",
+      "part": "CP_D10_P5",
+      "ref": "C1",
+      "value": "1000uF-10V"
+    },
+    {
+      "block": "serial",
+      "part": "WIRE_UART",
+      "ref": "J1",
+      "value": "UART2-3V3"
+    },
+    {
+      "block": "bank1",
+      "part": "WIRE_SERVO_L",
+      "ref": "S1",
+      "value": "MG995-PADS"
+    },
+    {
+      "block": "bank2",
+      "part": "WIRE_SERVO_L",
+      "ref": "S2",
+      "value": "MG995-PADS"
+    },
+    {
+      "block": "bank3",
+      "part": "WIRE_SERVO_L",
+      "ref": "S3",
+      "value": "MG995-PADS"
+    },
+    {
+      "block": "bank4",
+      "part": "WIRE_SERVO_L",
+      "ref": "S4",
+      "value": "MG995-PADS"
+    },
+    {
+      "block": "bank5",
+      "part": "WIRE_SERVO_R",
+      "ref": "S5",
+      "value": "MG995-PADS"
+    },
+    {
+      "block": "bank6",
+      "part": "WIRE_SERVO_R",
+      "ref": "S6",
+      "value": "MG995-PADS"
+    },
+    {
+      "block": "bank7",
+      "part": "WIRE_SERVO_R",
+      "ref": "S7",
+      "value": "MG995-PADS"
+    },
+    {
+      "block": "bank8",
+      "part": "WIRE_SERVO_R",
+      "ref": "S8",
+      "value": "MG995-PADS"
+    },
+    {
+      "block": "bank1",
+      "part": "R_0805",
+      "ref": "R1",
+      "value": "560R"
+    },
+    {
+      "block": "bank2",
+      "part": "R_0805",
+      "ref": "R2",
+      "value": "560R"
+    },
+    {
+      "block": "bank3",
+      "part": "R_0805",
+      "ref": "R3",
+      "value": "560R"
+    },
+    {
+      "block": "bank4",
+      "part": "R_0805",
+      "ref": "R4",
+      "value": "560R"
+    },
+    {
+      "block": "bank5",
+      "part": "R_0805",
+      "ref": "R5",
+      "value": "560R"
+    },
+    {
+      "block": "bank6",
+      "part": "R_0805",
+      "ref": "R6",
+      "value": "560R"
+    },
+    {
+      "block": "bank7",
+      "part": "R_0805",
+      "ref": "R7",
+      "value": "560R"
+    },
+    {
+      "block": "bank8",
+      "part": "R_0805",
+      "ref": "R8",
+      "value": "560R"
+    },
+    {
+      "block": "status",
+      "part": "R_0805",
+      "ref": "R9",
+      "value": "560R"
+    },
+    {
+      "block": "status",
+      "part": "R_0805",
+      "ref": "R10",
+      "value": "560R"
+    },
+    {
+      "block": "status",
+      "part": "R_0805",
+      "ref": "R11",
+      "value": "560R"
+    },
+    {
+      "block": "status",
+      "part": "LED_0805",
+      "ref": "D1",
+      "value": "RED"
+    },
+    {
+      "block": "status",
+      "part": "LED_0805",
+      "ref": "D2",
+      "value": "RED"
+    },
+    {
+      "block": "status",
+      "part": "LED_0805",
+      "ref": "D3",
+      "value": "RED"
+    }
+  ],
+  "nets": [
+    {
+      "class": "power",
+      "name": "V5",
+      "pins": [
+        "IN1.1",
+        "C1.1",
+        "U1.15",
+        "S1.2",
+        "S2.2",
+        "S3.2",
+        "S4.2",
+        "S5.2",
+        "S6.2",
+        "S7.2",
+        "S8.2"
+      ]
+    },
+    {
+      "class": "ground",
+      "name": "GND",
+      "pins": [
+        "IN1.2",
+        "C1.2",
+        "U1.14",
+        "U1.17",
+        "J1.3",
+        "S1.1",
+        "S2.1",
+        "S3.1",
+        "S4.1",
+        "S5.1",
+        "S6.1",
+        "S7.1",
+        "S8.1",
+        "D1.2",
+        "D2.2",
+        "D3.2"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO32",
+      "pins": [
+        "U1.6",
+        "R1.2"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "PWM1",
+      "pins": [
+        "R1.1",
+        "S1.3"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO33",
+      "pins": [
+        "U1.7",
+        "R2.2"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "PWM2",
+      "pins": [
+        "R2.1",
+        "S2.3"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO25",
+      "pins": [
+        "U1.8",
+        "R3.2"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "PWM3",
+      "pins": [
+        "R3.1",
+        "S3.3"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO26",
+      "pins": [
+        "U1.9",
+        "R4.2"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "PWM4",
+      "pins": [
+        "R4.1",
+        "S4.3"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO23",
+      "pins": [
+        "U1.30",
+        "R5.1"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "PWM5",
+      "pins": [
+        "R5.2",
+        "S5.3"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO22",
+      "pins": [
+        "U1.29",
+        "R6.1"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "PWM6",
+      "pins": [
+        "R6.2",
+        "S6.3"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO21",
+      "pins": [
+        "U1.26",
+        "R7.1"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "PWM7",
+      "pins": [
+        "R7.2",
+        "S7.3"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO19",
+      "pins": [
+        "U1.25",
+        "R8.1"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "PWM8",
+      "pins": [
+        "R8.2",
+        "S8.3"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO27",
+      "pins": [
+        "U1.10",
+        "R9.2"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "LED1",
+      "pins": [
+        "R9.1",
+        "D1.1"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO14",
+      "pins": [
+        "U1.11",
+        "R10.2"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "LED2",
+      "pins": [
+        "R10.1",
+        "D2.1"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "IO13",
+      "pins": [
+        "U1.13",
+        "R11.2"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "LED3",
+      "pins": [
+        "R11.1",
+        "D3.1"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "RX2",
+      "pins": [
+        "U1.21",
+        "J1.1"
+      ]
+    },
+    {
+      "class": "signal",
+      "name": "TX2",
+      "pins": [
+        "U1.22",
+        "J1.2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[workspace]
+members=["engine","cli","mcp-server"]
+resolver="3"
+
+[workspace.dependencies]
+serde={version="1",features=["derive"]}
+serde_json={version="1",features=["float_roundtrip"]}
+anyhow="1"
+pcb-engine={path="engine"}

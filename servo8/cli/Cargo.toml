@@ -1,0 +1,10 @@
+[package]
+name="pcb-ai"
+version="0.1.0"
+edition="2024"
+
+[dependencies]
+pcb-engine.workspace=true
+serde_json.workspace=true
+anyhow.workspace=true
+toml="1"

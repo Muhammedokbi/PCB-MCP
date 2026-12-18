@@ -1,0 +1,14 @@
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\thiserror/2f1d497ab45e4339\out\thiserror-2f1d497ab45e4339.d: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\thiserror/32a903241ea84e12\out/private.rs
+
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\thiserror/2f1d497ab45e4339\out\libthiserror-2f1d497ab45e4339.rlib: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\thiserror/32a903241ea84e12\out/private.rs
+
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\thiserror/2f1d497ab45e4339\out\libthiserror-2f1d497ab45e4339.rmeta: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\thiserror/32a903241ea84e12\out/private.rs
+
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs:
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\thiserror/32a903241ea84e12\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\LİA\\Documents\\PCB-MCP\\servo8\\target\\release\\build\\thiserror/32a903241ea84e12\\out

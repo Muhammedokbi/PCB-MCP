@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="900" viewBox="0 0 1100 900">
+ <rect width="1100" height="900" fill="#101c2b"/>
+ <g font-family="Segoe UI, Arial, sans-serif" fill="#e6f1ff" font-size="16">
+ <text x="46" y="51" font-size="25" font-weight="bold">ESP32 DevKit V1  /  8 × MG995</text>
+ <text x="1054" y="50" fill="#ffd189" text-anchor="end">Tek giriş  ·  5 V / 3 A  ·  Sınırlı yük</text>
+ <path d="M46 76 H1054" stroke="#465974"/>
+ <rect x="48" y="115" width="214" height="706" rx="8" fill="#1a3047" stroke="#42607b"/>
+ <text x="68" y="150" font-weight="bold" font-size="19">U1</text><text x="68" y="177" fill="#9ab8cf">30 pin</text>
+ <g fill="#9ab8cf" font-size="14"><text x="390" y="118" text-anchor="middle">Seri direnç</text><text x="576" y="118">Lehim padleri</text><text x="817" y="118" fill="#ffaf76">+5 V</text><text x="916" y="118" fill="#80b6ff">GND</text></g>
+ <path d="M835 137 V800 H1024 M835 800 V831 H276 V796 H262" fill="none" stroke="#ffaf76" stroke-width="3"/>
+ <path d="M934 137 V754 H1024 M934 754 V776 H262" fill="none" stroke="#80b6ff" stroke-width="3"/>
+ <text x="242" y="801" text-anchor="end">VIN</text><text x="242" y="781" text-anchor="end">GND × 2</text>
+ <g stroke="#e5f0fc" fill="#101c2b" stroke-width="2"><circle cx="1024" cy="800" r="6"/><circle cx="1024" cy="754" r="6"/></g>
+ <text x="1040" y="806">+</text><text x="1040" y="759">−</text><text x="1024" y="729" text-anchor="middle">IN1</text>
+ <path d="M835 800 H735 V794 M720 794 H750 M720 785 H750 M735 785 V776" fill="none" stroke="#f3f6ff" stroke-width="2"/>
+ <circle cx="735" cy="776" r="4" fill="#80b6ff"/><circle cx="835" cy="800" r="4" fill="#ffaf76"/>
+ <text x="702" y="810" text-anchor="end">C1   1000 µF / 10 V</text><text x="753" y="805">+</text>
+ <g transform="translate(0 149)">
+ <text x="242" y="5" text-anchor="end">IO32</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R1</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">PWM1</text><rect x="555" y="-16" width="195" height="32" rx="4" fill="#1a3047" stroke="#42607b"/>
+ <text x="589" y="6" font-weight="bold">S1</text>
+ <circle cx="566" r="5" stroke="#70e1cd" fill="#101c2b" stroke-width="2"/>
+ <path d="M661 0 H835" stroke="#ffaf76" stroke-width="2"/><circle cx="835" r="4" fill="#ffaf76"/>
+ <circle cx="661" r="5" stroke="#ffaf76" stroke-width="2" fill="#101c2b"/>
+ <path d="M732 0 V10 H934" stroke="#80b6ff" fill="none" stroke-width="2"/><circle cx="934" cy="10" r="4" fill="#80b6ff"/>
+ <circle cx="732" r="5" stroke="#80b6ff" stroke-width="2" fill="#101c2b"/></g><g transform="translate(0 194)">
+ <text x="242" y="5" text-anchor="end">IO33</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R2</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">PWM2</text><rect x="555" y="-16" width="195" height="32" rx="4" fill="#1a3047" stroke="#42607b"/>
+ <text x="589" y="6" font-weight="bold">S2</text>
+ <circle cx="566" r="5" stroke="#70e1cd" fill="#101c2b" stroke-width="2"/>
+ <path d="M661 0 H835" stroke="#ffaf76" stroke-width="2"/><circle cx="835" r="4" fill="#ffaf76"/>
+ <circle cx="661" r="5" stroke="#ffaf76" stroke-width="2" fill="#101c2b"/>
+ <path d="M732 0 V10 H934" stroke="#80b6ff" fill="none" stroke-width="2"/><circle cx="934" cy="10" r="4" fill="#80b6ff"/>
+ <circle cx="732" r="5" stroke="#80b6ff" stroke-width="2" fill="#101c2b"/></g><g transform="translate(0 239)">
+ <text x="242" y="5" text-anchor="end">IO25</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R3</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">PWM3</text><rect x="555" y="-16" width="195" height="32" rx="4" fill="#1a3047" stroke="#42607b"/>
+ <text x="589" y="6" font-weight="bold">S3</text>
+ <circle cx="566" r="5" stroke="#70e1cd" fill="#101c2b" stroke-width="2"/>
+ <path d="M661 0 H835" stroke="#ffaf76" stroke-width="2"/><circle cx="835" r="4" fill="#ffaf76"/>
+ <circle cx="661" r="5" stroke="#ffaf76" stroke-width="2" fill="#101c2b"/>
+ <path d="M732 0 V10 H934" stroke="#80b6ff" fill="none" stroke-width="2"/><circle cx="934" cy="10" r="4" fill="#80b6ff"/>
+ <circle cx="732" r="5" stroke="#80b6ff" stroke-width="2" fill="#101c2b"/></g><g transform="translate(0 284)">
+ <text x="242" y="5" text-anchor="end">IO26</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R4</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">PWM4</text><rect x="555" y="-16" width="195" height="32" rx="4" fill="#1a3047" stroke="#42607b"/>
+ <text x="589" y="6" font-weight="bold">S4</text>
+ <circle cx="566" r="5" stroke="#70e1cd" fill="#101c2b" stroke-width="2"/>
+ <path d="M661 0 H835" stroke="#ffaf76" stroke-width="2"/><circle cx="835" r="4" fill="#ffaf76"/>
+ <circle cx="661" r="5" stroke="#ffaf76" stroke-width="2" fill="#101c2b"/>
+ <path d="M732 0 V10 H934" stroke="#80b6ff" fill="none" stroke-width="2"/><circle cx="934" cy="10" r="4" fill="#80b6ff"/>
+ <circle cx="732" r="5" stroke="#80b6ff" stroke-width="2" fill="#101c2b"/></g><g transform="translate(0 329)">
+ <text x="242" y="5" text-anchor="end">IO23</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R5</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">PWM5</text><rect x="555" y="-16" width="195" height="32" rx="4" fill="#1a3047" stroke="#42607b"/>
+ <text x="589" y="6" font-weight="bold">S5</text>
+ <circle cx="566" r="5" stroke="#70e1cd" fill="#101c2b" stroke-width="2"/>
+ <path d="M661 0 H835" stroke="#ffaf76" stroke-width="2"/><circle cx="835" r="4" fill="#ffaf76"/>
+ <circle cx="661" r="5" stroke="#ffaf76" stroke-width="2" fill="#101c2b"/>
+ <path d="M732 0 V10 H934" stroke="#80b6ff" fill="none" stroke-width="2"/><circle cx="934" cy="10" r="4" fill="#80b6ff"/>
+ <circle cx="732" r="5" stroke="#80b6ff" stroke-width="2" fill="#101c2b"/></g><g transform="translate(0 374)">
+ <text x="242" y="5" text-anchor="end">IO22</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R6</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">PWM6</text><rect x="555" y="-16" width="195" height="32" rx="4" fill="#1a3047" stroke="#42607b"/>
+ <text x="589" y="6" font-weight="bold">S6</text>
+ <circle cx="566" r="5" stroke="#70e1cd" fill="#101c2b" stroke-width="2"/>
+ <path d="M661 0 H835" stroke="#ffaf76" stroke-width="2"/><circle cx="835" r="4" fill="#ffaf76"/>
+ <circle cx="661" r="5" stroke="#ffaf76" stroke-width="2" fill="#101c2b"/>
+ <path d="M732 0 V10 H934" stroke="#80b6ff" fill="none" stroke-width="2"/><circle cx="934" cy="10" r="4" fill="#80b6ff"/>
+ <circle cx="732" r="5" stroke="#80b6ff" stroke-width="2" fill="#101c2b"/></g><g transform="translate(0 419)">
+ <text x="242" y="5" text-anchor="end">IO21</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R7</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">PWM7</text><rect x="555" y="-16" width="195" height="32" rx="4" fill="#1a3047" stroke="#42607b"/>
+ <text x="589" y="6" font-weight="bold">S7</text>
+ <circle cx="566" r="5" stroke="#70e1cd" fill="#101c2b" stroke-width="2"/>
+ <path d="M661 0 H835" stroke="#ffaf76" stroke-width="2"/><circle cx="835" r="4" fill="#ffaf76"/>
+ <circle cx="661" r="5" stroke="#ffaf76" stroke-width="2" fill="#101c2b"/>
+ <path d="M732 0 V10 H934" stroke="#80b6ff" fill="none" stroke-width="2"/><circle cx="934" cy="10" r="4" fill="#80b6ff"/>
+ <circle cx="732" r="5" stroke="#80b6ff" stroke-width="2" fill="#101c2b"/></g><g transform="translate(0 464)">
+ <text x="242" y="5" text-anchor="end">IO19</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R8</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">PWM8</text><rect x="555" y="-16" width="195" height="32" rx="4" fill="#1a3047" stroke="#42607b"/>
+ <text x="589" y="6" font-weight="bold">S8</text>
+ <circle cx="566" r="5" stroke="#70e1cd" fill="#101c2b" stroke-width="2"/>
+ <path d="M661 0 H835" stroke="#ffaf76" stroke-width="2"/><circle cx="835" r="4" fill="#ffaf76"/>
+ <circle cx="661" r="5" stroke="#ffaf76" stroke-width="2" fill="#101c2b"/>
+ <path d="M732 0 V10 H934" stroke="#80b6ff" fill="none" stroke-width="2"/><circle cx="934" cy="10" r="4" fill="#80b6ff"/>
+ <circle cx="732" r="5" stroke="#80b6ff" stroke-width="2" fill="#101c2b"/></g><g transform="translate(0 531)">
+ <text x="242" y="5" text-anchor="end">IO27</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R9</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">LED1</text><path d="M566 0 H934" stroke="#80b6ff" stroke-width="2"/><circle cx="934" r="4" fill="#80b6ff"/>
+ <path d="M566 -10 V10 L586 0 Z M586 -10 V10" stroke="#ff8580" stroke-width="2" fill="#ac4949"/>
+ <path d="M575 -11 l10 -9 h-5 M583 -9 l10 -9 h-5" stroke="#ff8580" stroke-width="1.6" fill="none"/>
+ <text x="609" y="-6">D1</text></g><g transform="translate(0 576)">
+ <text x="242" y="5" text-anchor="end">IO14</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R10</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">LED2</text><path d="M566 0 H934" stroke="#80b6ff" stroke-width="2"/><circle cx="934" r="4" fill="#80b6ff"/>
+ <path d="M566 -10 V10 L586 0 Z M586 -10 V10" stroke="#ff8580" stroke-width="2" fill="#ac4949"/>
+ <path d="M575 -11 l10 -9 h-5 M583 -9 l10 -9 h-5" stroke="#ff8580" stroke-width="1.6" fill="none"/>
+ <text x="609" y="-6">D2</text></g><g transform="translate(0 621)">
+ <text x="242" y="5" text-anchor="end">IO13</text>
+ <path d="M262 0 H363 M417 0 H566" fill="none" stroke="#70e1cd" stroke-width="2"/>
+ <rect x="363" y="-9" width="54" height="18" fill="#243648" stroke="#fed088" stroke-width="1.8"/>
+ <text x="390" y="5" font-size="14" text-anchor="middle">560 Ω</text>
+ <text x="346" y="-6" fill="#9ab8cf" font-size="13" text-anchor="end">R11</text>
+ <text x="473" y="-6" fill="#70e1cd" font-size="13">LED3</text><path d="M566 0 H934" stroke="#80b6ff" stroke-width="2"/><circle cx="934" r="4" fill="#80b6ff"/>
+ <path d="M566 -10 V10 L586 0 Z M586 -10 V10" stroke="#ff8580" stroke-width="2" fill="#ac4949"/>
+ <path d="M575 -11 l10 -9 h-5 M583 -9 l10 -9 h-5" stroke="#ff8580" stroke-width="1.6" fill="none"/>
+ <text x="609" y="-6">D3</text></g><text x="242" y="692" text-anchor="end">IO16</text><text x="242" y="734" text-anchor="end">IO17</text>
+ <path d="M262 687 H555 M262 729 H555" stroke="#70e1cd" stroke-width="2"/>
+ <g fill="#70e1cd"><text x="318" y="679">RX2</text><text x="318" y="721">TX2</text></g>
+ <rect x="555" y="670" width="195" height="75" rx="5" fill="#1a3047" stroke="#42607b"/>
+ <text x="577" y="699">J1   UART2</text><text x="577" y="726" fill="#9ab8cf">3,3 V TTL</text>
+ <path d="M750 708 H934" stroke="#80b6ff" stroke-width="2"/><circle cx="934" cy="708" r="4" fill="#80b6ff"/>
+ <g fill="#101c2b" stroke="#70e1cd" stroke-width="2"><circle cx="555" cy="687" r="5"/><circle cx="555" cy="729" r="5"/><circle cx="750" cy="708" r="5" stroke="#80b6ff"/></g>
+ <text x="48" y="874" fill="#9ab8cf" font-size="15">İşlev şeması   ·   Bağlantısız pinler gizli   ·   Lehim sırası için kart üzerindeki SIG, 5V ve GND işaretlerini izleyin.</text>
+ </g></svg>

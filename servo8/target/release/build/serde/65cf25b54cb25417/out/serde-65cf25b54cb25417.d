@@ -1,0 +1,14 @@
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\serde/65cf25b54cb25417\out\serde-65cf25b54cb25417.d: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\serde/c7237dd2ea0d45dd\out/private.rs
+
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\serde/65cf25b54cb25417\out\libserde-65cf25b54cb25417.rlib: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\serde/c7237dd2ea0d45dd\out/private.rs
+
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\serde/65cf25b54cb25417\out\libserde-65cf25b54cb25417.rmeta: C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\serde/c7237dd2ea0d45dd\out/private.rs
+
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs:
+C:\Users\LİA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs:
+C:\Users\LİA\Documents\PCB-MCP\servo8\target\release\build\serde/c7237dd2ea0d45dd\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\LİA\\Documents\\PCB-MCP\\servo8\\target\\release\\build\\serde/c7237dd2ea0d45dd\\out

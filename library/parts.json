@@ -1,0 +1,6 @@
+[
+ {"id":"CR2032_HOLDER","value":"CR2032","lcsc":"C964746","mpn":"BS-02-A1AK006","pkg":"BAT-TH_BS-02-A1AK006","uuid":"58ef75b642864b199526eb2d619dcedf","symbol":"130554dbc168400f8ba68d25c4a5a67a","size":[27,24],"pads":[["1",10.175,0,2,2,1.2],["2",-10.175,0,2,2,1.2]],"aliases":{"+":"1","-":"2"},"keywords":"pil yuvası battery"},
+ {"id":"TACT_6x6","value":"BUTTON","lcsc":"C51927193","mpn":"TS-6645DD6x6x6.5","pkg":"SW-TH_4P-L6.0-W6.0-TS-6645DD6X6X6.5","uuid":"bc2e1c255e244a49b7bf67afee4b1636","symbol":"5dcec259b53245f1addaa7fad0b05ea1","size":[9,7],"pads":[["1",-3.25,-2.25,1.6,1.6,1],["2",3.25,-2.25,1.6,1.6,1],["3",-3.25,2.25,1.6,1.6,1],["4",3.25,2.25,1.6,1.6,1]],"aliases":{},"keywords":"buton switch 1=2 3=4 normally open"},
+ {"id":"R_0805","value":"560R","lcsc":"C28636","mpn":"0805W8F5600T5E","pkg":"R0805","uuid":"b60f399a7a7e41848b2be1eb49c79141","symbol":"39efe64afe47a5fa9ef2169e5b0f97cc","size":[4.5,2.5],"pads":[["1",-1,0,1.1326,1.377,0],["2",1,0,1.1326,1.377,0]],"aliases":{},"keywords":"direnç resistor 560Ω"},
+ {"id":"LED_0805","value":"RED","lcsc":"C5342090","mpn":"SM0805HCL","pkg":"SM0805HCL_1A_2K","uuid":"","symbol":"","size":[4.5,2.5],"pads":[["1",-1.05,0,1.2,1.2,0],["2",1.05,0,1.2,1.2,0]],"aliases":{"A":"1","K":"2"},"keywords":"kırmızı red LED 2mA"}
+]
